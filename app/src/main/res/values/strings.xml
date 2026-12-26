@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidAutoHook</string>
+    <string name="xposed_description">解除 OriginOS com.vivo.daemonService 对 Android Auto 的底层启动拦截（error 102），并拦截设置更多连接地区限制弹窗直达设置页</string>
+</resources>
